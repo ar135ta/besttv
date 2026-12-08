@@ -20,7 +20,7 @@ try {
       hls: [
         {
           url:
-            "https://link.zozotv.xyz:443/live/Amir60/28602860/383.m3u8",
+            "https://sony-mei26.iwakpeyek443.workers.dev/hls/live/2020434-b/TEN2HD/master.m3u8?token=Token3s1s0n3xt4uoc3",
           mimetype: "application/x-mpegURL"
         }
       ],
